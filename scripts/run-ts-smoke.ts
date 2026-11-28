@@ -49,7 +49,15 @@ await build({
       fileName: () => `${name}.cjs`,
     },
     rolldownOptions: {
-      external: ['electron', 'better-sqlite3', ...smoke.external, ...builtinModules, /^node:/],
+      external: [
+        'electron',
+        'better-sqlite3',
+        'cheerio',
+        /^@uni-watch\//,
+        ...smoke.external,
+        ...builtinModules,
+        /^node:/,
+      ],
     },
   },
 });
