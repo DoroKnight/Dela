@@ -16,6 +16,7 @@ import { classroomModule } from '../sjtu/classroom';
 import { jwcModule } from '../sjtu/jwc';
 import { shuiyuanModule } from '../sjtu/shuiyuan';
 import { timetableModule } from '../sjtu/timetable';
+import { websiteTrackerModule } from '../sjtu/website-tracker';
 
 export const modules: ModuleDefinition[] = [
   workspaceModule,
@@ -35,4 +36,5 @@ export const modules: ModuleDefinition[] = [
   classroomModule,
   timetableModule,
   jwcModule,
+  websiteTrackerModule,
 ];
